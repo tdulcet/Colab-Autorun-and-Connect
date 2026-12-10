@@ -22,7 +22,7 @@ Firefox and Chromium add-on/WebExtension to automatically connect, reconnect and
 * Follows the [Firefox Photon Design](https://design.firefox.com/photon)
 * Compatible with Firefox for Android
 
-❤️ Please visit [tealdulcet.com](https://www.tealdulcet.com/) to support this extension and my other software development.
+❤️ Please visit [tealdulcet.com](https://tealdulcet.com/) to support this extension and my other open source software development.
 
 \* Tab rotate does not currently work well with Firefox on Windows because of [Bug 1615885](https://bugzilla.mozilla.org/show_bug.cgi?id=1615885).
 

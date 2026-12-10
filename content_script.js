@@ -110,7 +110,7 @@ function click(button, selector, text) {
  * @returns {void}
  */
 function connected() {
-	const button = document.querySelector("md-text-button[slot=primaryAction]");
+	const button = document.querySelector("md-filled-button");
 	const title = document.title.slice(0, Math.max(0, document.title.lastIndexOf(" - ")));
 
 	if (button) {
@@ -157,7 +157,7 @@ function connected() {
  * @returns {void}
  */
 function check() {
-	let button = document.querySelector("md-text-button[slot=primaryAction]");
+	let button = document.querySelector("md-filled-button");
 
 	if (button) {
 		const abutton = document.querySelector("md-text-button[slot=secondaryAction]");
